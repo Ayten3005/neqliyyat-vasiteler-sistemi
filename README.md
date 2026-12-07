@@ -1,6 +1,6 @@
-System.Collections.Generic kütüphanesini kullanarak;
+using System; using System.Collections.Generic;
 
-sınıf Araç { public string Marka; public int Hız;
+class Vehicle { public string Brand; public int Speed;
 
 public Vehicle(string brand, int speed)
 {
@@ -22,7 +22,7 @@ public override void MakeSound()
 }
 }
 
-sınıf Motosiklet : Araç { public Motosiklet(string marka, int hız) : base(marka, hız) { } }
+class Motorcycle : Vehicle { public Motorcycle(string brand, int speed) : base(brand, speed) { }
 
 public override void MakeSound()
 {
